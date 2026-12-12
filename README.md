@@ -57,6 +57,14 @@ python -m src.mendroster complete work/fix-it-day.sqlite bike-17
 
 The demo command refuses a database that already contains workshop records. Pick a new database path to reload the example.
 
+## Run the test suite
+
+The project uses Python's built-in `unittest` runner:
+
+```powershell
+python -m unittest discover -s tests -v
+```
+
 ## What the planner checks
 
 - **Skill lead:** one volunteer must meet every skill level requested by a job.

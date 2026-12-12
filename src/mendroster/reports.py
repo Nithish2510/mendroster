@@ -16,7 +16,9 @@ def _clock(minute: int) -> str:
 
 
 def plan_to_dict(plan: SchedulePlan) -> dict[str, Any]:
-    return asdict(plan)
+    data = asdict(plan)
+    data["scheduled_count"] = plan.scheduled_count
+    return data
 
 
 def plan_json(plan: SchedulePlan) -> str:
