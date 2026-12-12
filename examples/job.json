@@ -1,0 +1,12 @@
+{
+  "id": "lamp-03",
+  "title": "Desk lamp flickers",
+  "category": "electronics",
+  "urgency": 3,
+  "duration_minutes": 45,
+  "min_helpers": 1,
+  "skills": {"electronics": 2},
+  "tools": {"multimeter": 1},
+  "parts": {"wire": 1},
+  "description": "Intermittent power after warm-up."
+}

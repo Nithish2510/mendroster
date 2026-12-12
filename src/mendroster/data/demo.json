@@ -1,0 +1,35 @@
+{
+  "name": "Saturday Fix-It Cafe (fictional demo)",
+  "session_minutes": 360,
+  "tools": [
+    {"id": "multimeter", "name": "Digital multimeter", "quantity": 2},
+    {"id": "soldering-iron", "name": "Temperature-controlled soldering iron", "quantity": 1},
+    {"id": "hand-toolkit", "name": "General hand-tool kit", "quantity": 2},
+    {"id": "sewing-machine", "name": "Sewing machine", "quantity": 1},
+    {"id": "bike-stand", "name": "Bicycle repair stand", "quantity": 1}
+  ],
+  "parts": [
+    {"id": "fuse", "name": "Assorted fuse", "quantity": 3},
+    {"id": "wire", "name": "Insulated hookup wire", "quantity": 5},
+    {"id": "inner-tube", "name": "Bicycle inner tube", "quantity": 2},
+    {"id": "patch", "name": "Fabric patch", "quantity": 3},
+    {"id": "zipper", "name": "Replacement zipper", "quantity": 1}
+  ],
+  "volunteers": [
+    {"id": "ana", "name": "Ana", "available_from": 0, "available_until": 360, "max_minutes": 240, "skills": {"electronics": 4, "appliance": 3, "sewing": 2}},
+    {"id": "bala", "name": "Bala", "available_from": 45, "available_until": 360, "max_minutes": 210, "skills": {"sewing": 4, "bicycle": 2}},
+    {"id": "cyrus", "name": "Cyrus", "available_from": 0, "available_until": 300, "max_minutes": 180, "skills": {"bicycle": 4, "electronics": 2}},
+    {"id": "divya", "name": "Divya", "available_from": 120, "available_until": 360, "max_minutes": 180, "skills": {"electronics": 3, "appliance": 4}},
+    {"id": "elias", "name": "Elias", "available_from": 0, "available_until": 360, "max_minutes": 180, "skills": {"general-repair": 3, "bicycle": 2, "sewing": 1}}
+  ],
+  "jobs": [
+    {"id": "fan-04", "title": "Desk fan not turning", "category": "appliance", "urgency": 5, "duration_minutes": 60, "skills": {"electronics": 2, "appliance": 2}, "tools": {"multimeter": 1, "hand-toolkit": 1}, "parts": {"fuse": 1}, "description": "Check plug, fuse, and motor continuity."},
+    {"id": "bike-17", "title": "Rear tyre puncture", "category": "bicycle", "urgency": 4, "duration_minutes": 75, "skills": {"bicycle": 3}, "tools": {"bike-stand": 1, "hand-toolkit": 1}, "parts": {"inner-tube": 1}},
+    {"id": "coat-11", "title": "Coat seam and lining repair", "category": "textile", "urgency": 4, "duration_minutes": 90, "min_helpers": 2, "skills": {"sewing": 3}, "tools": {"sewing-machine": 1}, "parts": {"patch": 1}},
+    {"id": "lamp-08", "title": "Reading lamp flickers", "category": "electronics", "urgency": 3, "duration_minutes": 45, "skills": {"electronics": 2}, "tools": {"soldering-iron": 1, "multimeter": 1}, "parts": {"wire": 1}},
+    {"id": "kettle-09", "title": "Kettle switches off too early", "category": "appliance", "urgency": 3, "duration_minutes": 45, "skills": {"appliance": 3}, "tools": {"multimeter": 1}, "parts": {"fuse": 1}},
+    {"id": "chair-03", "title": "Loose chair joint", "category": "woodwork", "urgency": 3, "duration_minutes": 60, "skills": {"woodwork": 2}, "tools": {"hand-toolkit": 1}},
+    {"id": "radio-02", "title": "Portable radio loses power", "category": "electronics", "urgency": 2, "duration_minutes": 60, "skills": {"electronics": 4}, "tools": {"soldering-iron": 1, "multimeter": 1}, "parts": {"wire": 1}},
+    {"id": "bag-22", "title": "Backpack zipper pull replacement", "category": "textile", "urgency": 2, "duration_minutes": 45, "skills": {"sewing": 2}, "tools": {"sewing-machine": 1}, "parts": {"zipper": 1}}
+  ]
+}

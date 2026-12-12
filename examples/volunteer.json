@@ -1,0 +1,8 @@
+{
+  "id": "mira",
+  "name": "Mira",
+  "available_from": 30,
+  "available_until": 300,
+  "max_minutes": 180,
+  "skills": {"electronics": 3, "appliance": 2}
+}
